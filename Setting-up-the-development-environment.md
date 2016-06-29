@@ -1,4 +1,4 @@
-This instructions have been greatly inspired by the instructions to setup the developement environment for the [Netty](https://github.com/netty/netty/wiki/Setting-up-development-environment) project.
+These instructions have been greatly inspired by the instructions to setup the developement environment for the [Netty](https://github.com/netty/netty/wiki/Setting-up-development-environment) project.
 
 ## Use 64-bit operating system
 You must use a 64-bit operating system to contribute to the xwing-mini project.
